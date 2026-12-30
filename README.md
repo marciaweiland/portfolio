@@ -1,4 +1,4 @@
-# Portfólio — Márcia Weiland
+# Portfólio — Marcia Weiland
 
 Primeira versão do portfólio profissional em HTML, CSS e JavaScript puro.
 
