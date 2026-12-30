@@ -3,351 +3,339 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Marcia Weiland — Especialista em Negócios, Dados e Inteligência Artificial. Análise de negócios, produtos, varejo, integrações, BI e IA aplicada.">
-  <meta name="theme-color" content="#07172b">
-  <title>Marcia Weiland | Negócios, Dados e Inteligência Artificial</title>
+  <meta name="description" content="Portfólio profissional de Marcia Weiland — Negócios, Dados e Inteligência Artificial.">
+  <meta name="theme-color" content="#081a33">
+  <title>Marcia Weiland | Negócios, Dados e IA</title>
   <style>
     :root {
-      --navy: #07172b;
-      --navy-2: #0c2340;
-      --navy-3: #123456;
-      --blue: #83b8ed;
-      --blue-soft: #dcecff;
-      --ink: #15263a;
-      --muted: #617187;
-      --paper: #f5f8fc;
+      --navy: #081a33;
+      --navy-2: #102b50;
+      --blue: #3e78bd;
+      --cyan: #79c6d4;
+      --ink: #14243a;
+      --muted: #63748a;
+      --paper: #f4f7fb;
       --white: #fff;
       --line: #dce5ef;
-      --shadow: 0 18px 55px rgba(7,23,43,.10);
-      --radius: 18px;
+      --shadow: 0 18px 55px rgba(8, 26, 51, .10);
+      --radius: 20px;
       --max: 1160px;
     }
     * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+    html { scroll-behavior: smooth; }
     body {
-      margin: 0; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      color: var(--ink); background: var(--paper); line-height: 1.65;
+      margin: 0; background: var(--paper); color: var(--ink);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
     }
     a { color: inherit; text-decoration: none; }
-    .wrap { width: min(var(--max), calc(100% - 44px)); margin: auto; }
+    .wrap { width: min(var(--max), calc(100% - 44px)); margin: 0 auto; }
     .topbar {
-      position: sticky; top: 0; z-index: 20; color: #edf5ff;
-      background: rgba(7,23,43,.94); backdrop-filter: blur(14px);
-      border-bottom: 1px solid rgba(255,255,255,.09);
+      position: sticky; top: 0; z-index: 10; backdrop-filter: blur(16px);
+      background: rgba(8, 26, 51, .94); border-bottom: 1px solid rgba(255,255,255,.10);
     }
-    .nav { min-height: 74px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-    .brand { font-weight: 800; letter-spacing: .08em; font-size: 1.08rem; }
-    .brand span { color: var(--blue); }
-    .navlinks { display: flex; align-items: center; gap: 25px; font-size: .88rem; color: #c5d4e6; }
-    .navlinks a:hover { color: white; }
-    .nav-cta { border: 1px solid rgba(131,184,237,.65); padding: 9px 15px; border-radius: 999px; color: white; }
-    .menu-btn { display: none; background: none; color: white; border: 1px solid #47617d; border-radius: 9px; padding: 8px 11px; font-size: 1.1rem; }
+    .nav { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { color: white; font-weight: 750; letter-spacing: .02em; white-space: nowrap; }
+    .brand span { color: var(--cyan); }
+    .navlinks { display: flex; gap: 24px; align-items: center; color: #d8e4f2; font-size: .9rem; }
+    .navlinks a:hover { color: var(--cyan); }
+    .menu { display: none; color: white; background: transparent; border: 1px solid #47607e; border-radius: 10px; padding: 8px 12px; }
     .hero {
-      color: white; background:
-      radial-gradient(circle at 78% 20%, rgba(61,127,190,.22), transparent 29%),
-      radial-gradient(circle at 10% 100%, rgba(42,92,143,.18), transparent 35%),
-      linear-gradient(125deg, #07172b 0%, #0b2340 58%, #102f50 100%);
-      padding: 104px 0 92px; overflow: hidden; position: relative;
+      color: white; overflow: hidden; position: relative;
+      background:
+        radial-gradient(ellipse at 82% 28%, rgba(62,120,189,.35), transparent 36%),
+        radial-gradient(ellipse at 10% 95%, rgba(121,198,212,.13), transparent 35%),
+        linear-gradient(125deg, #07162c 0%, #0b2342 58%, #102e54 100%);
+      padding: 104px 0 92px;
     }
-    .hero:after { content:""; position:absolute; width:520px; height:520px; border:1px solid rgba(131,184,237,.12); border-radius:50%; right:-190px; bottom:-300px; box-shadow:0 0 0 45px rgba(131,184,237,.025),0 0 0 90px rgba(131,184,237,.02); }
-    .eyebrow { color: var(--blue); text-transform: uppercase; letter-spacing: .16em; font-size: .72rem; font-weight: 800; }
-    h1 { font-size: clamp(2.8rem, 7vw, 5.45rem); line-height: 1.03; letter-spacing: -.055em; margin: 19px 0 15px; max-width: 850px; }
-    .hero h2 { font-size: clamp(1.25rem, 2.6vw, 1.9rem); font-weight: 500; color: #b9d8f7; letter-spacing: -.025em; margin: 0 0 22px; }
-    .hero-copy { max-width: 720px; font-size: 1.12rem; color: #d4e1ef; margin: 0; }
-    .hero-actions { display:flex; gap: 13px; flex-wrap:wrap; margin-top: 34px; }
-    .btn { display:inline-flex; align-items:center; justify-content:center; gap:9px; padding: 12px 19px; border-radius:999px; font-weight:700; font-size:.9rem; transition:.2s ease; }
-    .btn-primary { background:#e9f3ff; color:#0a2039; }
-    .btn-primary:hover { transform:translateY(-2px); background:white; }
-    .btn-ghost { border:1px solid rgba(210,230,250,.38); color:white; }
-    .btn-ghost:hover { background:rgba(255,255,255,.08); }
-    .hero-tags { display:flex; flex-wrap:wrap; gap:9px; margin-top:44px; }
-    .tag { border:1px solid rgba(166,204,241,.22); background:rgba(255,255,255,.055); color:#d4e5f7; border-radius:999px; padding:7px 12px; font-size:.77rem; }
+    .hero:after {
+      content: ""; position: absolute; width: 520px; height: 520px; right: -180px; top: 10px;
+      border: 1px solid rgba(121,198,212,.22); border-radius: 50%;
+      box-shadow: 0 0 0 55px rgba(121,198,212,.035), 0 0 0 110px rgba(121,198,212,.025);
+      pointer-events: none;
+    }
+    .hero-grid { display: grid; grid-template-columns: 1.25fr .75fr; gap: 60px; align-items: center; position: relative; z-index: 1; }
+    .eyebrow { color: var(--cyan); font-size: .78rem; text-transform: uppercase; letter-spacing: .19em; font-weight: 750; }
+    h1 { font-size: clamp(2.8rem, 6vw, 5.3rem); line-height: 1.02; letter-spacing: -.055em; margin: 18px 0 22px; max-width: 760px; }
+    .hero h1 span { color: #9ed9e2; }
+    .lead { font-size: clamp(1.08rem, 1.8vw, 1.28rem); color: #d5e1ef; max-width: 690px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 9px; padding: 13px 19px; border-radius: 999px; font-weight: 700; font-size: .92rem; transition: .2s ease; }
+    .btn-primary { background: #a5dce4; color: #08203b; }
+    .btn-primary:hover { background: white; transform: translateY(-2px); }
+    .btn-ghost { border: 1px solid rgba(255,255,255,.34); color: white; }
+    .btn-ghost:hover { border-color: var(--cyan); color: var(--cyan); }
+    .signal-card {
+      border: 1px solid rgba(255,255,255,.16); background: rgba(255,255,255,.07);
+      border-radius: 24px; padding: 26px; backdrop-filter: blur(8px); box-shadow: 0 24px 70px rgba(0,0,0,.16);
+    }
+    .signal-label { color: #a9bfd5; text-transform: uppercase; font-size: .72rem; letter-spacing: .16em; }
+    .signal-title { color: white; font-size: 1.15rem; font-weight: 700; margin: 10px 0 20px; }
+    .signal-row { display: flex; align-items: center; justify-content: space-between; padding: 13px 0; border-top: 1px solid rgba(255,255,255,.13); color: #dbe7f4; font-size: .9rem; }
+    .signal-row strong { color: var(--cyan); font-size: 1rem; }
     section { padding: 88px 0; }
-    .section-head { max-width:760px; margin-bottom:38px; }
-    .kicker { color:#427db5; text-transform:uppercase; letter-spacing:.15em; font-size:.72rem; font-weight:800; }
-    h2.section-title { color:var(--navy); font-size:clamp(2rem,4vw,3rem); letter-spacing:-.045em; line-height:1.12; margin:10px 0 14px; }
-    .lead { color:var(--muted); font-size:1.08rem; margin:0; }
-    .about-grid { display:grid; grid-template-columns: 1.3fr .7fr; gap:50px; align-items:start; }
-    .about-text p { color:#53647a; margin:0 0 17px; }
-    .stats { display:grid; grid-template-columns:1fr 1fr; gap:13px; }
-    .stat { background:white; border:1px solid var(--line); border-radius:15px; padding:21px; box-shadow:0 8px 25px rgba(8,35,64,.035); }
-    .stat strong { display:block; color:var(--navy); font-size:2rem; letter-spacing:-.05em; line-height:1.1; }
-    .stat span { display:block; color:var(--muted); font-size:.8rem; margin-top:8px; line-height:1.4; }
-    .dark-section { background:var(--navy); color:white; }
-    .dark-section .section-title { color:white; }
-    .dark-section .lead { color:#b9cadd; }
-    .pillars { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
-    .pillar { border:1px solid rgba(173,207,240,.17); background:rgba(255,255,255,.045); border-radius:var(--radius); padding:25px; }
-    .pillar .num { color:var(--blue); font-size:.75rem; font-weight:800; letter-spacing:.12em; }
-    .pillar h3 { font-size:1.13rem; margin:12px 0 8px; color:white; }
-    .pillar p { color:#b9cadd; font-size:.91rem; margin:0; }
-    .cases { display:grid; gap:20px; }
-    .case { display:grid; grid-template-columns: 190px 1fr; background:white; border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; box-shadow:0 8px 28px rgba(8,35,64,.045); }
-    .case-side { background:linear-gradient(145deg,#0a1e36,#12395f); color:white; padding:27px 24px; display:flex; flex-direction:column; justify-content:space-between; min-height:220px; }
-    .case-side small { color:#9fc7ef; letter-spacing:.13em; font-weight:800; }
-    .case-side strong { font-size:2.7rem; line-height:1; color:rgba(255,255,255,.9); letter-spacing:-.06em; }
-    .case-body { padding:28px 32px; }
-    .case-body h3 { color:var(--navy); font-size:1.35rem; line-height:1.25; margin:0 0 11px; letter-spacing:-.025em; }
-    .case-body p { color:#5a6a7e; margin:0 0 15px; }
-    .case-body ul { padding-left:19px; margin:12px 0 0; color:#53647a; display:grid; grid-template-columns:1fr 1fr; gap:7px 25px; font-size:.9rem; }
-    .case-label { color:#477eaf; font-size:.72rem; text-transform:uppercase; letter-spacing:.12em; font-weight:800; }
-    .skills-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
-    .skill-card { background:white; border:1px solid var(--line); border-radius:16px; padding:23px; }
-    .skill-card h3 { color:var(--navy); margin:0 0 12px; font-size:1.02rem; }
-    .skill-card p { color:#64748a; margin:0; font-size:.9rem; }
-    .chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:15px; }
-    .chip { font-size:.75rem; color:#244d75; background:#edf5fd; border:1px solid #d9e9f8; padding:6px 10px; border-radius:999px; }
-    .timeline { border-left:2px solid #cbdced; padding-left:25px; display:grid; gap:22px; }
-    .timeline-item { position:relative; }
-    .timeline-item:before { content:""; position:absolute; width:10px;height:10px;border-radius:50%;background:#4d8dc7;left:-31px;top:8px;box-shadow:0 0 0 5px #e7f1fb; }
-    .timeline-item h3 { margin:0 0 5px; color:var(--navy); font-size:1rem; }
-    .timeline-item p { margin:0; color:#65758a; font-size:.9rem; }
-    .contact { background:linear-gradient(125deg,#07172b,#102f50); color:white; }
-    .contact .section-title { color:white; }
-    .contact .lead { color:#c0d0e1; }
-    .contact-panel { display:flex; align-items:center; justify-content:space-between; gap:30px; border:1px solid rgba(180,213,245,.2); background:rgba(255,255,255,.045); border-radius:20px; padding:32px; margin-top:32px; }
-    .contact-panel p { color:#c0d0e1; margin:7px 0 0; }
-    footer { background:#05111f; color:#8296ac; padding:24px 0; font-size:.78rem; }
-    footer .wrap { display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
-    .note { color:#7b8999; font-size:.78rem; margin-top:20px; }
-    @media(max-width:850px) {
-      .navlinks { display:none; position:absolute; left:0; right:0; top:74px; padding:20px 24px 24px; background:#07172b; flex-direction:column; align-items:flex-start; border-bottom:1px solid #29415e; }
-      .navlinks.open { display:flex; }
-      .menu-btn { display:block; }
-      .about-grid { grid-template-columns:1fr; gap:30px; }
-      .pillars,.skills-grid { grid-template-columns:1fr 1fr; }
-      .case { grid-template-columns:140px 1fr; }
-      .case-body ul { grid-template-columns:1fr; }
+    .section-head { display: flex; justify-content: space-between; align-items: end; gap: 30px; margin-bottom: 36px; }
+    .kicker { color: #3e78bd; text-transform: uppercase; letter-spacing: .16em; font-size: .74rem; font-weight: 800; }
+    h2 { color: var(--navy); font-size: clamp(2rem, 4vw, 3.1rem); line-height: 1.12; letter-spacing: -.04em; margin: 10px 0 0; }
+    .section-intro { max-width: 510px; color: var(--muted); margin: 0; }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
+    .panel { background: white; border: 1px solid var(--line); border-radius: var(--radius); padding: 30px; box-shadow: 0 8px 30px rgba(8,26,51,.035); }
+    .panel p { margin: 0 0 14px; color: #53657b; }
+    .panel p:last-child { margin-bottom: 0; }
+    .metrics { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .metric { background: #f2f6fb; border: 1px solid #e4ebf3; border-radius: 15px; padding: 18px; }
+    .metric strong { display: block; color: var(--navy); font-size: 1.8rem; letter-spacing: -.04em; line-height: 1.2; }
+    .metric span { color: var(--muted); font-size: .82rem; }
+    .case-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .case-card { background: white; border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; box-shadow: 0 10px 35px rgba(8,26,51,.045); display: flex; flex-direction: column; min-height: 310px; }
+    .case-no { color: #4c84c0; font-size: .75rem; letter-spacing: .16em; font-weight: 800; }
+    .case-card h3 { color: var(--navy); font-size: 1.28rem; line-height: 1.25; margin: 14px 0 12px; }
+    .case-card p { color: var(--muted); font-size: .93rem; margin: 0 0 20px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: auto; }
+    .tag { background: #edf3f9; color: #355879; border-radius: 999px; padding: 6px 10px; font-size: .72rem; font-weight: 700; }
+    .dark-section { background: var(--navy); color: white; }
+    .dark-section h2 { color: white; }
+    .dark-section .section-intro { color: #b7c8db; }
+    .cap-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .cap { border: 1px solid rgba(255,255,255,.14); background: rgba(255,255,255,.055); border-radius: 17px; padding: 23px; }
+    .cap .symbol { color: var(--cyan); font-size: 1.3rem; }
+    .cap h3 { margin: 10px 0 8px; font-size: 1.05rem; }
+    .cap p { color: #b8c8d9; font-size: .88rem; margin: 0; }
+    .experience { display: grid; grid-template-columns: .72fr 1.28fr; gap: 38px; }
+    .timeline-label { color: #3e78bd; font-size: .78rem; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; }
+    .timeline-title { color: var(--navy); font-size: 1.55rem; margin: 10px 0 6px; }
+    .timeline-sub { color: var(--muted); }
+    .experience-copy { border-left: 2px solid #c9d8e8; padding-left: 28px; }
+    .experience-copy p { color: #56677d; margin-top: 0; }
+    .experience-copy ul { color: #56677d; padding-left: 19px; }
+    .learning { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .learning-card { background: white; border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; }
+    .learning-card h3 { margin: 0 0 12px; color: var(--navy); }
+    .learning-card ul { padding-left: 19px; color: var(--muted); margin-bottom: 0; }
+    .education-list { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .education-item, .cert-group { background: white; border: 1px solid var(--line); border-radius: var(--radius); padding: 23px; }
+    .education-item h3, .cert-group h3 { margin: 0 0 7px; color: var(--navy); font-size: 1.05rem; }
+    .education-item .meta { color: #3e78bd; font-size: .82rem; font-weight: 750; margin-bottom: 9px; }
+    .education-item p, .cert-group p { color: var(--muted); font-size: .9rem; margin: 0; }
+    .cert-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .cert-group ul { padding-left: 19px; color: var(--muted); margin: 10px 0 0; font-size: .9rem; }
+    .cert-note { color: var(--muted); font-size: .84rem; margin-top: 20px; }
+    .contact { background: linear-gradient(125deg, #e9f0f7, #f7f9fc); border-top: 1px solid var(--line); }
+    .contact-box { display: flex; align-items: center; justify-content: space-between; gap: 30px; background: white; border: 1px solid var(--line); border-radius: 24px; padding: 34px; box-shadow: var(--shadow); }
+    .contact-box h2 { font-size: 2rem; }
+    .contact-box p { color: var(--muted); margin-bottom: 0; }
+    footer { background: #06152a; color: #9db0c5; padding: 24px 0; font-size: .82rem; }
+    footer .wrap { display: flex; justify-content: space-between; gap: 18px; flex-wrap: wrap; }
+    @media (max-width: 850px) {
+      .hero-grid, .about-grid, .experience { grid-template-columns: 1fr; }
+      .hero-grid { gap: 35px; }
+      .case-grid, .cap-grid { grid-template-columns: 1fr 1fr; }
+      .section-head { display: block; }
+      .section-intro { margin-top: 16px; }
     }
-    @media(max-width:600px) {
-      .wrap { width:min(var(--max),calc(100% - 32px)); }
-      .hero { padding:78px 0 68px; }
-      section { padding:66px 0; }
-      .pillars,.skills-grid { grid-template-columns:1fr; }
-      .case { grid-template-columns:1fr; }
-      .case-side { min-height:105px; flex-direction:row; align-items:center; }
-      .case-side strong { font-size:2.1rem; }
-      .case-body { padding:23px; }
-      .stats { gap:10px; }
-      .stat { padding:17px; }
-      .contact-panel { align-items:flex-start; flex-direction:column; padding:24px; }
-      .nav { min-height:66px; }
-      .navlinks { top:66px; }
+    @media (max-width: 620px) {
+      .wrap { width: min(100% - 30px, var(--max)); }
+      .nav { min-height: 64px; }
+      .menu { display: block; }
+      .navlinks { display: none; position: absolute; top: 64px; left: 0; right: 0; background: var(--navy); padding: 18px 22px 24px; flex-direction: column; align-items: flex-start; }
+      .navlinks.open { display: flex; }
+      .hero { padding: 72px 0 64px; }
+      section { padding: 66px 0; }
+      .case-grid, .cap-grid, .learning, .metrics, .education-list, .cert-grid { grid-template-columns: 1fr; }
+      .contact-box { display: block; padding: 25px; }
+      .contact-box .btn { margin-top: 22px; }
     }
   </style>
 </head>
 <body>
-<header class="topbar">
-  <div class="wrap nav">
-    <a class="brand" href="#inicio">MW<span>.</span></a>
-    <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" id="menuBtn">☰</button>
-    <nav class="navlinks" id="navlinks" aria-label="Navegação principal">
-      <a href="#sobre">Sobre</a><a href="#atuacao">Atuação</a><a href="#cases">Cases</a><a href="#competencias">Competências</a><a href="#formacao">Formação</a><a class="nav-cta" href="#contato">Contato</a>
-    </nav>
-  </div>
-</header>
-
-<main>
-  <section class="hero" id="inicio">
-    <div class="wrap">
-      <div class="eyebrow">Negócios · Dados · Inteligência Artificial</div>
-      <h1>Marcia<br>Weiland<span style="color:#83b8ed">.</span></h1>
-      <h2>Especialista em Negócios, Dados e Inteligência Artificial</h2>
-      <p class="hero-copy">Transformo necessidades de negócio em soluções tecnológicas, conectando estratégia, processos, dados e pessoas para impulsionar a evolução de produtos e operações.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#cases">Conheça meus cases <span aria-hidden="true">→</span></a>
-        <a class="btn btn-ghost" href="#contato">Vamos conversar</a>
-      </div>
-      <div class="hero-tags">
-        <span class="tag">Business Analysis</span><span class="tag">Product Ownership</span><span class="tag">ERP &amp; Varejo</span><span class="tag">E-commerce</span><span class="tag">Business Intelligence</span><span class="tag">IA aplicada aos negócios</span>
-      </div>
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="#inicio">MW<span>.</span></a>
+      <button class="menu" id="menuButton" aria-expanded="false" aria-controls="navlinks">Menu</button>
+      <nav class="navlinks" id="navlinks" aria-label="Navegação principal">
+        <a href="#perfil">Perfil</a><a href="#cases">Cases</a><a href="#competencias">Competências</a><a href="#trajetoria">Trajetória</a><a href="#formacao">Formação</a><a href="#certificacoes">Certificações</a><a href="#contato">Contato</a>
+      </nav>
     </div>
-  </section>
+  </header>
 
-  <section id="sobre">
-    <div class="wrap">
-      <div class="section-head">
-        <div class="kicker">Perfil profissional</div>
-        <h2 class="section-title">Visão de negócio.<br>Profundidade funcional. Conexão com tecnologia.</h2>
-        <p class="lead">Uma trajetória construída na interseção entre operações empresariais, produtos digitais e tecnologia.</p>
-      </div>
-      <div class="about-grid">
-        <div class="about-text">
-          <p>Minha trajetória profissional foi construída na interseção entre negócios, processos e tecnologia. Ao longo de mais de 20 anos de experiência corporativa, desenvolvi uma visão ampla das operações empresariais, com aproximadamente 15 anos de atuação em Sistemas e Tecnologia e forte especialização nos segmentos de varejo, ERP e e-commerce.</p>
-          <p>Atuei na análise e evolução de produtos e soluções tecnológicas, conectando necessidades de negócio às possibilidades técnicas. Minha experiência envolve análise de negócios, gestão de produtos, requisitos, processos, integrações, qualidade de software e Business Intelligence.</p>
-          <p>Tenho facilidade para compreender cenários complexos, identificar oportunidades de melhoria, estruturar problemas e conduzir soluções em colaboração com equipes multidisciplinares. Minha atuação combina investigação, visão sistêmica, definição funcional e acompanhamento da entrega.</p>
-          <p>Atualmente, amplio essa experiência com estudos e aplicações em Análise de Dados, Inteligência Artificial e tecnologias emergentes, incorporando novas ferramentas à minha atuação em negócios.</p>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Negócios · Tecnologia · Inteligência</div>
+          <h1>Marcia <span>Weiland</span></h1>
+          <p class="lead"><strong>Especialista em Negócios, Dados e Inteligência Artificial.</strong><br>
+          Conecto estratégia, processos e tecnologia para estruturar soluções que respondem a desafios reais de negócio.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#cases">Explorar cases <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-ghost" href="#contato">Entrar em contato</a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/marcia-regina-weiland-8443018a/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          </div>
         </div>
-        <div class="stats">
-          <div class="stat"><strong>20+</strong><span>anos de experiência no ambiente corporativo</span></div>
-          <div class="stat"><strong>15</strong><span>anos de atuação em Sistemas e Tecnologia</span></div>
-          <div class="stat"><strong>10</strong><span>anos de experiência com foco em varejo</span></div>
-          <div class="stat"><strong>3</strong><span>frentes integradas: Negócios, Dados e IA</span></div>
+        <aside class="signal-card" aria-label="Áreas de atuação">
+          <div class="signal-label">Visão integrada</div>
+          <div class="signal-title">Da necessidade de negócio à solução tecnológica.</div>
+          <div class="signal-row"><span>Business Analysis & Product</span><strong>01</strong></div>
+          <div class="signal-row"><span>Integrações & Ecossistemas</span><strong>02</strong></div>
+          <div class="signal-row"><span>BI, Dados & IA</span><strong>03</strong></div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="perfil">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="kicker">01 / Perfil</div><h2>Negócio no centro.<br>Tecnologia como meio.</h2></div>
+          <p class="section-intro">Uma trajetória construída na interseção entre processos empresariais, produtos de tecnologia, sistemas de gestão e informação para tomada de decisão.</p>
+        </div>
+        <div class="about-grid">
+          <div class="panel">
+            <p>Minha experiência reúne análise de negócios, gestão e evolução de produtos, integração de sistemas e Business Intelligence, com atuação especialmente ligada a ERP, varejo, e-commerce, processos fiscais e meios de pagamento.</p>
+            <p>Atuo conectando necessidades de usuários e gestores à definição de requisitos, regras de negócio e soluções funcionais, em colaboração com equipes técnicas e diferentes stakeholders.</p>
+            <p>Atualmente, amplio essa base com estudos em análise de dados, ciência de dados e inteligência artificial aplicada aos negócios.</p>
+          </div>
+          <div class="metrics">
+            <div class="metric"><strong>20+</strong><span>anos de trajetória profissional</span></div>
+            <div class="metric"><strong>14+</strong><span>anos de experiência na CIGAM</span></div>
+            <div class="metric"><strong>800</strong><span>demandas em backlog compartilhado e fluxo contínuo</span></div>
+            <div class="metric"><strong>1.800+</strong><span>testes criados e executados</span></div>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="dark-section" id="atuacao">
-    <div class="wrap">
-      <div class="section-head">
-        <div class="kicker">Como gero valor</div>
-        <h2 class="section-title">Atuação transversal entre negócio e tecnologia</h2>
-        <p class="lead">Da compreensão do problema à definição funcional, priorização e validação da solução.</p>
-      </div>
-      <div class="pillars">
-        <article class="pillar"><div class="num">01 / NEGÓCIOS</div><h3>Estratégia e análise</h3><p>Investigo necessidades, processos e cenários operacionais para identificar problemas, oportunidades e alternativas de solução.</p></article>
-        <article class="pillar"><div class="num">02 / PRODUTO &amp; TECNOLOGIA</div><h3>Definição e evolução</h3><p>Estruturo requisitos e regras de negócio, analiso impactos, apoio decisões de produto e trabalho em conjunto com equipes técnicas.</p></article>
-        <article class="pillar"><div class="num">03 / DADOS &amp; IA</div><h3>Informação para decisões</h3><p>Conecto dados aos objetivos de negócio por meio de indicadores, análises, BI e aplicação de novas ferramentas de inteligência artificial.</p></article>
-      </div>
-    </div>
-  </section>
-
-  <section id="cases">
-    <div class="wrap">
-      <div class="section-head">
-        <div class="kicker">Experiência aplicada</div>
-        <h2 class="section-title">Cases profissionais</h2>
-        <p class="lead">Experiências que demonstram a conexão entre contexto de negócio, complexidade funcional e evolução tecnológica.</p>
-      </div>
-      <div class="cases">
-        <article class="case">
-          <div class="case-side"><small>CASE 01</small><strong>01</strong></div>
-          <div class="case-body">
-            <div class="case-label">Gestão de produto · ERP · Varejo</div>
+    <section id="cases">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="kicker">02 / Cases profissionais</div><h2>Experiência aplicada<br>a desafios reais.</h2></div>
+          <p class="section-intro">Três frentes que demonstram a amplitude da atuação: evolução de produtos, integração de ecossistemas e inteligência de negócios.</p>
+        </div>
+        <div class="case-grid">
+          <article class="case-card">
+            <div class="case-no">CASE 01</div>
             <h3>Gestão e evolução de um ecossistema tecnológico para o varejo</h3>
-            <p>Atuação transversal na evolução de soluções de gestão para o varejo, conectando necessidades de clientes e operação à estratégia de produto e às possibilidades técnicas. Responsabilidade funcional em um ambiente com múltiplos domínios, integrações e diferentes perfis de usuários.</p>
-            <ul>
-              <li>Gestão e priorização compartilhada de backlog contínuo, com média aproximada de 800 demandas em fluxo.</li>
-              <li>Investigação de problemas, descoberta de necessidades e identificação proativa de oportunidades.</li>
-              <li>Definição de requisitos, regras de negócio, alternativas funcionais e critérios de validação.</li>
-              <li>Análise de impactos entre módulos, produtos, processos e integrações.</li>
-              <li>Participação em decisões de arquitetura em conjunto com Analistas de Sistemas.</li>
-              <li>Atuação em qualidade de software, com criação e execução de mais de 1.800 testes.</li>
-              <li>Experiência em soluções de retaguarda e operação de loja, incluindo documentos fiscais, carrinho, promoções e painéis.</li>
-              <li>Alinhamento com áreas de negócio, clientes, usuários e equipes multidisciplinares.</li>
-            </ul>
-            <p class="note">Contexto de escala: ecossistema ERP com aproximadamente 10 mil clientes. Os números de backlog e testes serão refinados na revisão final para explicitar períodos, critérios e atribuições.</p>
-          </div>
-        </article>
-        <article class="case">
-          <div class="case-side"><small>CASE 02</small><strong>02</strong></div>
-          <div class="case-body">
-            <div class="case-label">Integrações · E-commerce · Pagamentos</div>
-            <h3>Integrações de sistemas e evolução do ecossistema de e-commerce</h3>
-            <p>Análise funcional de fluxos entre ERP, plataformas de comércio eletrônico, hubs e soluções de pagamento. Atuação na compreensão dos dados e regras que sustentam a operação, identificação de falhas e validação das correções com os times técnicos.</p>
-            <ul>
-              <li>Experiência com VTEX, Nuvemshop, Moovin, Magazord e hubs de integração.</li>
-              <li>Mapeamento de campos, layouts, transformações, regras e consistência de dados.</li>
-              <li>Análise de fluxos de produtos, clientes, pedidos, estoque, preços e disponibilidade.</li>
-              <li>Investigação de falhas de sincronização e análise de logs e mensagens de erro.</li>
-              <li>Validação de cenários fiscais de NF-e e NFC-e, incluindo emissão, cancelamento, contingência e rejeições.</li>
-              <li>Análise funcional de fluxos de TEF, SiTef, Autar e PIX, incluindo autorização, cancelamento e retorno de transações.</li>
-              <li>Apoio a implantações e migrações de plataformas, com homologação de dados e processos.</li>
-              <li>Documentação, treinamento e orientação de usuários e clientes.</li>
-            </ul>
-            <p class="note">Atuação concentrada em análise funcional, especificação, interlocução técnica e homologação — não na implementação de código ou arquitetura física das integrações.</p>
-          </div>
-        </article>
-        <article class="case">
-          <div class="case-side"><small>CASE 03</small><strong>03</strong></div>
-          <div class="case-body">
-            <div class="case-label">Business Intelligence · SQL · Analytics</div>
-            <h3>Business Intelligence, análise de dados e inteligência de negócio</h3>
-            <p>Experiência profissional em BI conectando necessidades gerenciais aos dados do ERP. Participação na definição da lógica de negócio dos indicadores, critérios de cálculo e estrutura das informações apresentadas aos usuários.</p>
-            <ul>
-              <li>Levantamento das necessidades de gestão e identificação das informações relevantes.</li>
-              <li>Definição de indicadores, métricas, fórmulas, filtros, agrupamentos e dimensões.</li>
-              <li>Identificação de módulos, processos e fontes de dados do ERP.</li>
-              <li>Consultas SQL para investigação, cruzamento, filtragem e validação de dados.</li>
-              <li>Validação dos resultados do BI em relação aos dados de origem e às regras de negócio.</li>
-              <li>Participação com a equipe técnica na definição de relacionamentos, granularidade e consolidação.</li>
-              <li>Análises históricas, comparações entre períodos, tendências e evolução de resultados.</li>
-            </ul>
-            <p class="note">A experiência profissional em BI é complementada atualmente por formação em análise de dados, aprofundamento em SQL, estudos de Power BI e IA aplicada aos negócios.</p>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section id="competencias" style="background:#edf3f9">
-    <div class="wrap">
-      <div class="section-head">
-        <div class="kicker">Conhecimentos</div>
-        <h2 class="section-title">Competências e tecnologias</h2>
-        <p class="lead">Um repertório construído na prática e ampliado continuamente por estudos e novas ferramentas.</p>
-      </div>
-      <div class="skills-grid">
-        <article class="skill-card"><h3>Análise de negócios e requisitos</h3><p>Compreensão de cenários, descoberta de necessidades, estruturação de problemas e tradução de objetivos em soluções.</p><div class="chips"><span class="chip">Business Analysis</span><span class="chip">Requisitos</span><span class="chip">Regras de negócio</span><span class="chip">Processos</span><span class="chip">BPMN</span></div></article>
-        <article class="skill-card"><h3>Produto e gestão</h3><p>Priorização, evolução de produtos, gestão de demandas e alinhamento entre stakeholders e equipes.</p><div class="chips"><span class="chip">Product Ownership</span><span class="chip">Backlog</span><span class="chip">Roadmap</span><span class="chip">Métodos ágeis</span></div></article>
-        <article class="skill-card"><h3>ERP, varejo e e-commerce</h3><p>Conhecimento funcional de operações de loja, retaguarda, integrações e jornadas comerciais.</p><div class="chips"><span class="chip">ERP</span><span class="chip">Varejo</span><span class="chip">VTEX</span><span class="chip">Nuvemshop</span><span class="chip">Moovin</span><span class="chip">Magazord</span></div></article>
-        <article class="skill-card"><h3>Integrações e pagamentos</h3><p>Análise de fluxos, dados, cenários de integração, homologação e operação transacional.</p><div class="chips"><span class="chip">APIs — visão funcional</span><span class="chip">TEF</span><span class="chip">SiTef</span><span class="chip">Autar</span><span class="chip">PIX</span><span class="chip">NF-e / NFC-e</span></div></article>
-        <article class="skill-card"><h3>Dados e Business Intelligence</h3><p>Definição de indicadores, lógica de negócio, investigação e validação de dados.</p><div class="chips"><span class="chip">BI</span><span class="chip">SQL</span><span class="chip">Análise de dados</span><span class="chip">Storytelling</span><span class="chip">Power BI — em desenvolvimento</span></div></article>
-        <article class="skill-card"><h3>Qualidade e IA aplicada</h3><p>Qualidade funcional, testes e uso de ferramentas de IA para ampliar produtividade e análise.</p><div class="chips"><span class="chip">Testes funcionais</span><span class="chip">Homologação</span><span class="chip">Regressão</span><span class="chip">IA generativa</span><span class="chip">Claude</span></div></article>
-      </div>
-    </div>
-  </section>
-
-  <section id="formacao">
-    <div class="wrap">
-      <div class="section-head">
-        <div class="kicker">Aprendizado contínuo</div>
-        <h2 class="section-title">Formação e desenvolvimento</h2>
-        <p class="lead">Aprofundamento técnico para integrar novas competências à experiência em negócios e tecnologia.</p>
-      </div>
-      <div class="timeline">
-        <div class="timeline-item"><h3>MBI em Inteligência Artificial, Data Science e Big Data</h3><p>Em andamento — aprofundamento em dados, inteligência artificial e aplicações analíticas.</p></div>
-        <div class="timeline-item"><h3>IBM SkillsBuild — Análise de Dados</h3><p>Formação em conceitos de dados, análise e visualização, preparação e limpeza de dados e storytelling.</p></div>
-        <div class="timeline-item"><h3>Anthropic Claude Academy</h3><p>Certificações e trilhas de aprendizagem relacionadas ao uso de IA generativa.</p></div>
-        <div class="timeline-item"><h3>Estudos complementares</h3><p>Aprofundamento contínuo em SQL, Power BI, análise de dados, segurança da informação e perícia forense.</p></div>
-      </div>
-      <p class="note">Os nomes oficiais dos cursos, instituições, datas e links de verificação das certificações serão inseridos na revisão final.</p>
-    </div>
-  </section>
-
-  <section class="dark-section" id="atuacao-consultoria">
-    <div class="wrap">
-      <div class="section-head">
-        <div class="kicker">Possibilidades de atuação</div>
-        <h2 class="section-title">Experiência aplicada a desafios reais de negócio</h2>
-        <p class="lead">Contribuição em posições estratégicas e operacionais, ou em projetos com escopo definido.</p>
-      </div>
-      <div class="pillars">
-        <article class="pillar"><div class="num">OPORTUNIDADES CLT</div><h3>Negócios e produtos</h3><p>Analista de Negócios Sênior, Product Owner, Especialista de Negócios, Produtos e Sistemas, Requisitos e Processos.</p></article>
-        <article class="pillar"><div class="num">CONSULTORIA</div><h3>Diagnóstico e evolução</h3><p>Mapeamento de processos, análise funcional, requisitos, avaliação de integrações e apoio à evolução de sistemas.</p></article>
-        <article class="pillar"><div class="num">DADOS &amp; IA</div><h3>Inteligência de negócio</h3><p>Definição de indicadores e regras de negócio, validação de informações e identificação de oportunidades de uso de dados e IA.</p></article>
-      </div>
-    </div>
-  </section>
-
-  <section class="contact" id="contato">
-    <div class="wrap">
-      <div class="kicker">Contato</div>
-      <h2 class="section-title">Vamos conversar?</h2>
-      <p class="lead">Aberta a oportunidades profissionais e projetos em que negócios, processos e tecnologia precisem trabalhar de forma integrada.</p>
-      <div class="contact-panel">
-        <div><strong style="font-size:1.2rem">Marcia Weiland</strong><p>Especialista em Negócios, Dados e Inteligência Artificial</p></div>
-        <div class="hero-actions" style="margin:0">
-          <a class="btn btn-primary" href="https://www.linkedin.com/in/marcia-regina-weiland-8443018a/" target="_blank" rel="noopener">LinkedIn ↗</a>
-          <a class="btn btn-ghost" href="mailto:marcia.cbrs@gmail.com">E-mail</a>
+            <p>Análise de negócios, gestão de backlog, evolução de produtos, desenho funcional de soluções e qualidade em um ambiente de ERP e operação de varejo.</p>
+            <div class="tags"><span class="tag">Business Analysis</span><span class="tag">Product Ownership</span><span class="tag">ERP</span><span class="tag">QA</span></div>
+          </article>
+          <article class="case-card">
+            <div class="case-no">CASE 02</div>
+            <h3>Integrações de sistemas e evolução do e-commerce</h3>
+            <p>Integrações comerciais, fiscais e financeiras entre ERP, plataformas digitais, hubs, soluções de pagamento e processos de operação.</p>
+            <div class="tags"><span class="tag">VTEX</span><span class="tag">NF-e / NFC-e</span><span class="tag">TEF / PIX</span><span class="tag">Integrações</span></div>
+          </article>
+          <article class="case-card">
+            <div class="case-no">CASE 03</div>
+            <h3>Business Intelligence, análise de dados e IA</h3>
+            <p>Definição de indicadores e regras de negócio, modelagem funcional, SQL, dashboards e validação de informações gerenciais.</p>
+            <div class="tags"><span class="tag">BI</span><span class="tag">SQL</span><span class="tag">Data Analytics</span><span class="tag">IA aplicada</span></div>
+          </article>
         </div>
-      
-  </section>
-</main>
-<footer><div class="wrap"><span>© <span id="year"></span> Marcia Weiland</span><span>Negócios · Dados · Tecnologia</span></div></footer>
-<script>
-  const menuBtn = document.getElementById('menuBtn');
-  const navlinks = document.getElementById('navlinks');
-  menuBtn.addEventListener('click', () => {
-    const open = navlinks.classList.toggle('open');
-    menuBtn.setAttribute('aria-expanded', String(open));
-  });
-  navlinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-    navlinks.classList.remove('open');
-    menuBtn.setAttribute('aria-expanded', 'false');
-  }));
-  document.getElementById('year').textContent = new Date().getFullYear();
-</script>
+      </div>
+    </section>
+
+    <section class="dark-section" id="competencias">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="kicker">03 / Competências</div><h2>Uma visão transversal<br>de negócio e tecnologia.</h2></div>
+          <p class="section-intro">Competências construídas na prática e ampliadas continuamente por formação e desenvolvimento técnico.</p>
+        </div>
+        <div class="cap-grid">
+          <article class="cap"><div class="symbol">↗</div><h3>Negócios & Produtos</h3><p>Análise de negócios, requisitos, gestão de backlog, priorização, roadmap, stakeholders e evolução de produtos.</p></article>
+          <article class="cap"><div class="symbol">⌘</div><h3>Sistemas & Integrações</h3><p>ERP, varejo, e-commerce, integrações fiscais, meios de pagamento, mapeamento de dados e diagnóstico funcional.</p></article>
+          <article class="cap"><div class="symbol">▦</div><h3>Dados & BI</h3><p>Indicadores, regras de negócio, SQL, fontes de dados, modelagem funcional, dashboards e análise gerencial.</p></article>
+          <article class="cap"><div class="symbol">◎</div><h3>Qualidade & Entrega</h3><p>Testes funcionais, exploratórios, regressivos e integrados, homologação e validação de soluções.</p></article>
+          <article class="cap"><div class="symbol">⌁</div><h3>Processos & Operação</h3><p>Varejo, logística, e-commerce, processos fiscais, financeiros e operacionais.</p></article>
+          <article class="cap"><div class="symbol">✳</div><h3>IA aplicada aos negócios</h3><p>Desenvolvimento de competências em IA generativa e exploração de aplicações em contextos empresariais.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="trajetoria">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="kicker">04 / Trajetória</div><h2>Experiência construída<br>em ambientes complexos.</h2></div>
+        </div>
+        <div class="experience">
+          <div>
+            <div class="timeline-label">Experiência profissional</div>
+            <div class="timeline-title">CIGAM</div>
+            <div class="timeline-sub">Sistemas de gestão empresarial<br>Atuação em negócios, produtos, varejo, integrações e BI</div>
+          </div>
+          <div class="experience-copy">
+            <p>Trajetória de mais de 14 anos na empresa, com passagem por atividades ligadas aos processos financeiros e contábeis e evolução para funções de análise de negócios, produto, qualidade, integrações e Business Intelligence.</p>
+            <ul>
+              <li>Atuação em soluções de ERP e ecossistemas de varejo.</li>
+              <li>Interface entre usuários, clientes, áreas de negócio e equipes técnicas.</li>
+              <li>Participação na evolução de produtos, integrações e soluções analíticas.</li>
+              <li>Experiência em qualidade de software, testes e homologação.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="formacao">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="kicker">05 / Formação acadêmica</div><h2>Conhecimento em evolução.</h2></div>
+          <p class="section-intro">Formação multidisciplinar que conecta tecnologia, gestão, dados, inteligência artificial e estratégia de negócios.</p>
+        </div>
+        <div class="education-list">
+          <article class="education-item"><h3>PUCRS — MBA em AI, Data Science e Big Data</h3><div class="meta">Abril de 2026 – em andamento</div><p>Modelagem preditiva, análise e qualidade de dados, machine learning aplicado a negócios, ética em IA, inteligência financeira orientada por dados, operações, inovação e governança de dados.</p></article>
+          <article class="education-item"><h3>UNIASSELVI — Desenvolvimento de Sistemas com Python</h3><div class="meta">Novembro de 2026 – em andamento</div><p>Formação em desenvolvimento de sistemas com Python.</p></article>
+          <article class="education-item"><h3>UNIASSELVI — MBA em Big Data e Governança Estratégica de Dados</h3><div class="meta">Fevereiro de 2026 – Julho de 2026 · Concluído</div><p>Business Intelligence, gestão estratégica, Balanced Scorecard, governança e gestão de dados, privacidade e LGPD.</p></article>
+          <article class="education-item"><h3>UNIASSELVI — Especialização em Direito Civil</h3><div class="meta">Abril de 2025 – Dezembro de 2025 · Concluída</div><p>Teoria geral do Direito Civil, obrigações e contratos, responsabilidade civil, direitos reais, família e sucessões.</p></article>
+          <article class="education-item"><h3>UNIASSELVI — MBA em Gestão de Projetos</h3><div class="meta">Julho de 2018 – Maio de 2022 · Concluído</div><p>Planejamento estratégico, metodologia PMBOK, escopo, tempo, custos, riscos, qualidade, comunicação, liderança e gestão de equipes.</p></article>
+          <article class="education-item"><h3>UNIASSELVI — Pós-graduação em Governança de TI</h3><div class="meta">Maio de 2018 – Março de 2019 · Concluída</div><p>Governança de serviços de TI, ITIL, gestão de incidentes e mudanças, segurança da informação, riscos, auditoria e continuidade de serviços.</p></article>
+          <article class="education-item"><h3>UNIASSELVI — Tecnologia em Análise e Desenvolvimento de Sistemas</h3><div class="meta">Julho de 2014 – Julho de 2017 · Concluída</div><p>Engenharia de software, programação orientada a objetos, estruturas de dados, desenvolvimento web, bancos de dados, redes e sistemas distribuídos.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="certificacoes">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="kicker">06 / Licenças e certificações</div><h2>Aprendizado aplicado.</h2></div>
+          <p class="section-intro">Credenciais selecionadas e organizadas por área de conhecimento, com foco em dados, IA, negócios, produto e tecnologia.</p>
+        </div>
+        <div class="cert-grid">
+          <article class="cert-group"><h3>Dados, BI e Analytics</h3><ul>
+            <li>IBM — Data Fundamentals: Fundamentos de Dados (dez. 2026).</li><li>IBM — Data Classification (dez. 2026).</li><li>IBM — Data Usability for Organizations (dez. 2026).</li><li>SOFTEX — Análise de Dados no Power BI (nov. 2026).</li><li>SOFTEX — Visualizar Dados no Power BI (nov. 2026).</li><li>SOFTEX — Modelar Dados no Power BI (nov. 2026).</li><li>SQL Intermediário — CIGAM.</li><li>SQL Completo — Bluesoft.</li>
+          </ul></article>
+          <article class="cert-group"><h3>Inteligência Artificial e IA Generativa</h3><ul>
+            <li>Anthropic — AI Fluency: Framework and Foundations (dez. 2026).</li><li>Anthropic — Claude 101 (dez. 2026).</li><li>Anthropic — Claude Code 101 (dez. 2026).</li><li>Anthropic — Introduction to Claude Cowork (dez. 2026).</li><li>SOFTEX — Trilha Copilot FluencIA (out. 2026).</li><li>LinkedIn — Claude: Avançado; Claude: Além do Prompt; Claude para Iniciantes (nov. 2026).</li><li>LinkedIn — Indústria 4.0: Inteligência Artificial e Aprendizado de Máquina (nov. 2026).</li></ul></article>
+          <article class="cert-group"><h3>Negócios, Produto e Gestão</h3><ul>
+            <li>LinkedIn — Aspectos Essenciais da Análise Estratégica de Negócios (nov. 2026).</li><li>LinkedIn — Como Desenvolver sua Estratégia Digital (out. 2026).</li><li>DIO — Estratégia de Negócios com OKR (set. 2026).</li><li>DIO — Formação Scrum Master Certification (jan. 2026).</li><li>Certiprof — Scrum Foundation Professional Certificate (jan. 2019).</li><li>Wildtech — Product Owner: Papel, Artefatos e Cerimônias (out. 2020).</li><li>Wildtech — Histórias de Usuários (dez. 2018).</li><li>Academia de Forense Digital — Mapeamento de Processos de Negócios (jun. 2024).</li></ul></article>
+          <article class="cert-group"><h3>UX, Design e Tecnologia</h3><ul>
+            <li>DIO — Formação UX Designer com utilização Figma (nov. 2026).</li><li>IBM — User Experience Design Fundamentals (nov. 2026).</li><li>DIO — Formação DevOps Fundamentals (nov. 2026; credencial com validade expirada).</li><li>FIAP — Design Thinking (jun. 2026; credencial com validade expirada).</li></ul></article>
+        </div>
+        <p class="cert-note">A relação destaca credenciais alinhadas ao posicionamento profissional atual. Credenciais expiradas estão identificadas.</p>
+      </div>
+    </section>
+
+    <section class="contact" id="contato">
+      <div class="wrap">
+        <div class="contact-box">
+          <div><div class="kicker">07 / Contato</div><h2>Vamos conversar?</h2><p>Aberta a oportunidades profissionais e projetos de consultoria em negócios e tecnologia.<br><a href="https://www.linkedin.com/in/marcia-regina-weiland-8443018a/" target="_blank" rel="noopener">LinkedIn</a> · <a href="mailto:marcia.cbrs@gmail.com">marcia.cbrs@gmail.com</a></p></div>
+          <a class="btn btn-primary" href="mailto:marcia.cbrs@gmail.com">Enviar e-mail ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap"><span>© <span id="year"></span> Marcia Weiland</span><span>Negócios · Dados · Inteligência Artificial</span></div></footer>
+  <script>
+    const menuButton = document.getElementById('menuButton');
+    const nav = document.getElementById('navlinks');
+    menuButton.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded', String(open));
+    });
+    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      nav.classList.remove('open');
+      menuButton.setAttribute('aria-expanded', 'false');
+    }));
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
